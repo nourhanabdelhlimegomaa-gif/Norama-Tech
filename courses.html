@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <script>
+    (function(){var t=localStorage.getItem('norama_theme')||'dark',l=localStorage.getItem('norama_lang')||'ar';
+    document.documentElement.setAttribute('data-theme',t);
+    document.documentElement.setAttribute('lang',l);
+    document.documentElement.setAttribute('dir',l==='ar'?'rtl':'ltr');})();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses | Norama Tech</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div id="loading-screen">
+    <div class="brand-icon loader-logo mx-auto"><i class="fas fa-code"></i></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <p class="loader-text" data-i18n="loading">جاري التحميل...</p>
+  </div>
+  <canvas id="particles-canvas"></canvas>
+  <div class="custom-cursor"></div><div class="cursor-dot"></div>
+
+  <nav class="navbar navbar-expand-lg navbar-norama fixed-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-norama" href="index.html">
+        <span class="brand-icon"><i class="fas fa-code"></i></span>
+        <span data-i18n="brand">نوراما تك</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link nav-link-norama" href="index.html" data-i18n="nav_home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-norama" href="about.html" data-i18n="nav_about">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-norama" href="services.html" data-i18n="nav_services">الخدمات</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-norama" href="projects.html" data-i18n="nav_projects">المشاريع</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-norama" href="blog.html" data-i18n="nav_blog">المدونة</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-norama" href="gallery.html" data-i18n="nav_gallery">المعرض</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-norama active" href="courses.html" data-i18n="nav_courses">الكورسات</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-norama" href="contact.html" data-i18n="nav_contact">تواصل</a></li>
+        </ul>
+        <div class="nav-controls">
+          <button class="btn-control" id="theme-toggle"><i class="fas fa-sun" id="theme-icon"></i></button>
+          <button class="btn-control btn-lang" id="lang-toggle"><span id="lang-toggle-text">EN</span></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header z-content">
+    <div class="container">
+      <h1 class="text-gradient" data-aos="fade-up" data-i18n="courses_page_title">الكورسات</h1>
+      <p class="text-secondary" data-aos="fade-up" data-aos-delay="100" data-i18n="courses_page_desc">طور مهاراتك مع كورسات عملية وشهادات معتمدة</p>
+      <nav class="breadcrumb-norama" data-aos="fade-up" data-aos-delay="200">
+        <a href="index.html" data-i18n="page_home">الرئيسية</a> / <span data-i18n="page_courses">الكورسات</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Courses Stats -->
+  <section class="section-padding pt-0 z-content">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-6 col-md-3" data-aos="fade-up">
+          <div class="glass-card text-center py-4">
+            <i class="fas fa-book-open fa-2x text-primary mb-2"></i>
+            <h3 class="mb-0">12+</h3>
+            <small class="text-secondary" data-i18n="courses_stat_courses">كورس متاح</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card text-center py-4">
+            <i class="fas fa-users fa-2x text-primary mb-2"></i>
+            <h3 class="mb-0">890+</h3>
+            <small class="text-secondary" data-i18n="course_students">متدرب</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card text-center py-4">
+            <i class="fas fa-chalkboard-teacher fa-2x text-primary mb-2"></i>
+            <h3 class="mb-0">8</h3>
+            <small class="text-secondary" data-i18n="courses_stat_instructors">مدرب خبير</small>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="glass-card text-center py-4">
+            <i class="fas fa-certificate fa-2x text-primary mb-2"></i>
+            <h3 class="mb-0">100%</h3>
+            <small class="text-secondary" data-i18n="courses_stat_cert">شهادة إتمام</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper courses-swiper mb-5" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="course-card course-card-enhanced">
+              <div class="course-img"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&h=220&fit=crop" alt=""></div>
+              <div class="course-body">
+                <span class="badge bg-danger mb-2">Featured</span>
+                <h5 data-i18n="course1_name">تطوير الويب</h5>
+                <div class="course-meta"><span><i class="fas fa-clock"></i> 48h</span><span><i class="fas fa-book"></i> 32</span></div>
+                <div class="course-price">999 <span data-i18n="price_sar">ر.س</span></div>
+                <div class="card-actions-row">
+                  <button type="button" class="btn btn-sm btn-outline-norama btn-course-details" data-course-id="1" data-i18n="btn_more_details">المزيد</button>
+                  <a href="contact.html" class="btn btn-sm btn-primary-norama" data-i18n="btn_enroll">سجّل</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="course-card course-card-enhanced">
+              <div class="course-img"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&h=220&fit=crop" alt=""></div>
+              <div class="course-body">
+                <h5 data-i18n="course2_name">UI/UX</h5>
+                <div class="course-meta"><span><i class="fas fa-clock"></i> 36h</span><span><i class="fas fa-book"></i> 24</span></div>
+                <div class="course-price">799 <span data-i18n="price_sar">ر.س</span></div>
+                <div class="card-actions-row">
+                  <button type="button" class="btn btn-sm btn-outline-norama btn-course-details" data-course-id="2" data-i18n="btn_more_details">المزيد</button>
+                  <a href="contact.html" class="btn btn-sm btn-primary-norama" data-i18n="btn_enroll">سجّل</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="course-card course-card-enhanced">
+              <div class="course-img"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500&h=220&fit=crop" alt=""></div>
+              <div class="course-body">
+                <h5 data-i18n="course4_name">Flutter</h5>
+                <div class="course-meta"><span><i class="fas fa-clock"></i> 42h</span><span><i class="fas fa-book"></i> 28</span></div>
+                <div class="course-price">899 <span data-i18n="price_sar">ر.س</span></div>
+                <div class="card-actions-row">
+                  <button type="button" class="btn btn-sm btn-outline-norama btn-course-details" data-course-id="4" data-i18n="btn_more_details">المزيد</button>
+                  <a href="contact.html" class="btn btn-sm btn-primary-norama" data-i18n="btn_enroll">سجّل</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination mt-4"></div>
+      </div>
+
+      <h3 class="mb-4" data-aos="fade-up" data-i18n="courses_all_title">جميع الكورسات</h3>
+      <div class="row g-4" id="courses-grid">
+        <!-- Course 1 -->
+        <div class="col-md-6 col-lg-6" data-aos="fade-up">
+          <div class="course-card course-card-enhanced h-100">
+            <div class="row g-0">
+              <div class="col-md-5"><div class="course-img h-100" style="min-height:220px"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=280&fit=crop" alt=""></div></div>
+              <div class="col-md-7"><div class="course-body">
+                <span class="badge bg-danger mb-2">Featured</span>
+                <h5 data-i18n="course1_name">تطوير الويب الشامل</h5>
+                <p class="course-instructor"><i class="fas fa-user-tie"></i> محمد أحمد</p>
+                <div class="course-meta">
+                  <span><i class="fas fa-clock"></i> 48 <span data-i18n="course_hours">ساعة</span></span>
+                  <span><i class="fas fa-book"></i> 32 <span data-i18n="course_lessons">درس</span></span>
+                  <span><i class="fas fa-signal"></i> <span data-i18n="course_level_beginner">مبتدئ</span></span>
+                </div>
+                <div class="course-rating"><i class="fas fa-star"></i> 4.9 <span class="reviews-count">(340)</span></div>
+                <p class="text-secondary small" data-i18n="course1_desc">من HTML إلى React - مسار كامل.</p>
+                <div class="course-topics">
+                  <span class="course-topic-tag">HTML/CSS</span>
+                  <span class="course-topic-tag">React</span>
+                  <span class="course-topic-tag">Node.js</span>
+                </div>
+                <div class="course-price">999 <span data-i18n="price_sar">ر.س</span></div>
+                <div class="card-actions-row">
+                  <button type="button" class="btn btn-outline-norama btn-course-details" data-course-id="1" data-i18n="btn_more_details">المزيد</button>
+                  <a href="contact.html" class="btn btn-primary-norama" data-i18n="btn_enroll">سجّل الآن</a>
+                </div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+        <!-- Course 2 -->
+        <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="course-card course-card-enhanced h-100">
+            <div class="row g-0">
+              <div class="col-md-5"><div class="course-img h-100" style="min-height:220px"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=280&fit=crop" alt=""></div></div>
+              <div class="col-md-7"><div class="course-body">
+                <span class="badge bg-warning text-dark mb-2">Popular</span>
+                <h5 data-i18n="course2_name">تصميم UI/UX</h5>
+                <p class="course-instructor"><i class="fas fa-user-tie"></i> سارة خالد</p>
+                <div class="course-meta">
+                  <span><i class="fas fa-clock"></i> 36 <span data-i18n="course_hours">ساعة</span></span>
+                  <span><i class="fas fa-book"></i> 24 <span data-i18n="course_lessons">درس</span></span>
+                  <span><i class="fas fa-signal"></i> <span data-i18n="course_level_intermediate">متوسط</span></span>
+                </div>
+                <div class="course-rating"><i class="fas fa-star"></i> 4.8 <span class="reviews-count">(220)</span></div>
+                <p class="text-secondary small" data-i18n="course2_desc">Figma وتجربة المستخدم.</p>
+                <div class="course-topics">
+                  <span class="course-topic-tag">Figma</span>
+                  <span class="course-topic-tag">UX Research</span>
+                </div>
+                <div class="course-price">799 <span data-i18n="price_sar">ر.س</span></div>
+                <div class="card-actions-row">
+                  <button type="button" class="btn btn-outline-norama btn-course-details" data-course-id="2" data-i18n="btn_more_details">المزيد</button>
+                  <a href="contact.html" class="btn btn-primary-norama" data-i18n="btn_enroll">سجّل الآن</a>
+                </div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+        <!-- Course 3 -->
+        <div class="col-md-6 col-lg-6" data-aos="fade-up">
+          <div class="course-card course-card-enhanced h-100">
+            <div class="row g-0">
+              <div class="col-md-5"><div class="course-img h-100" style="min-height:220px"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=280&fit=crop" alt=""></div></div>
+              <div class="col-md-7"><div class="course-body">
+                <h5 data-i18n="course3_name">التسويق الرقمي</h5>
+                <p class="course-instructor"><i class="fas fa-user-tie"></i> خالد العتيبي</p>
+                <div class="course-meta">
+                  <span><i class="fas fa-clock"></i> 30 <span data-i18n="course_hours">ساعة</span></span>
+                  <span><i class="fas fa-book"></i> 20 <span data-i18n="course_lessons">درس</span></span>
+                  <span><i class="fas fa-signal"></i> <span data-i18n="course_level_beginner">مبتدئ</span></span>
+                </div>
+                <div class="course-rating"><i class="fas fa-star"></i> 4.7 <span class="reviews-count">(180)</span></div>
+                <p class="text-secondary small" data-i18n="course3_desc">SEO وإعلانات وتحليلات.</p>
+                <div class="course-topics">
+                  <span class="course-topic-tag">Google Ads</span>
+                  <span class="course-topic-tag">Meta Ads</span>
+                </div>
+                <div class="course-price">599 <span data-i18n="price_sar">ر.س</span></div>
+                <div class="card-actions-row">
+                  <button type="button" class="btn btn-outline-norama btn-course-details" data-course-id="3" data-i18n="btn_more_details">المزيد</button>
+                  <a href="contact.html" class="btn btn-primary-norama" data-i18n="btn_enroll">سجّل الآن</a>
+                </div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+        <!-- Course 4 -->
+        <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="course-card course-card-enhanced h-100">
+            <div class="row g-0">
+              <div class="col-md-5"><div class="course-img h-100" style="min-height:220px"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=280&fit=crop" alt=""></div></div>
+              <div class="col-md-7"><div class="course-body">
+                <h5 data-i18n="course4_name">Flutter Development</h5>
+                <p class="course-instructor"><i class="fas fa-user-tie"></i> عمر الحربي</p>
+                <div class="course-meta">
+                  <span><i class="fas fa-clock"></i> 42 <span data-i18n="course_hours">ساعة</span></span>
+                  <span><i class="fas fa-book"></i> 28 <span data-i18n="course_lessons">درس</span></span>
+                  <span><i class="fas fa-signal"></i> <span data-i18n="course_level_intermediate">متوسط</span></span>
+                </div>
+                <div class="course-rating"><i class="fas fa-star"></i> 4.9 <span class="reviews-count">(150)</span></div>
+                <p class="text-secondary small" data-i18n="course4_desc">تطبيقات iOS و Android.</p>
+                <div class="course-topics">
+                  <span class="course-topic-tag">Dart</span>
+                  <span class="course-topic-tag">Firebase</span>
+                </div>
+                <div class="course-price">899 <span data-i18n="price_sar">ر.س</span></div>
+                <div class="card-actions-row">
+                  <button type="button" class="btn btn-outline-norama btn-course-details" data-course-id="4" data-i18n="btn_more_details">المزيد</button>
+                  <a href="contact.html" class="btn btn-primary-norama" data-i18n="btn_enroll">سجّل الآن</a>
+                </div>
+              </div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-more-wrap">
+        <a href="login.html" class="btn btn-primary-norama section-more-btn">
+          <span data-i18n="courses_login_cta">سجّل دخولك للوصول للكورسات</span>
+          <i class="fas fa-arrow-left"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-norama z-content">
+    <div class="container"></div>
+  </footer>
+  <button id="scroll-top"><i class="fas fa-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
